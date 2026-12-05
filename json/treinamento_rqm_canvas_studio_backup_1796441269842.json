@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "versao": "2.0.0",
+    "timestamp": 1796441269841,
+    "brand": "treinamento rqm"
+  },
+  "blocos": {
+    "data_txt_1794575743734": {
+      "top": "20px",
+      "left": "20px",
+      "width": 578,
+      "height": 902,
+      "type": "text",
+      "title": "Novo Bloco",
+      "campos": [
+        {
+          "html": "",
+          "className": "sub-campo"
+        },
+        {
+          "html": "<span data-teams=\"true\"><span style=\"font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Web&quot;, sans-serif; font-size: 14px; white-space: pre-wrap;\"><p><span style=\"font-size: inherit;\">São essas que eu tenho:</span></p><p>&nbsp;</p><p><span style=\"font-size: inherit;\">77028826899</span><br><span style=\"font-size: inherit;\">80377967955</span><br><span style=\"font-size: inherit;\">66519721034</span></p><p><span style=\"font-size: inherit;\">&nbsp;</span></p>&nbsp;</span><span style=\"font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Web&quot;, sans-serif; font-size: 14px; white-space: pre-wrap;\"><p>77028826899  6516710216922136  61984212868  2  200032600</p>&nbsp;</span><span style=\"font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Web&quot;, sans-serif; font-size: 14px; white-space: pre-wrap;\"><p>80377967955  4593830005966499  61981733720  2  200024397<br>\n80377967955  4219600005018243  61984212868  2  200031369<br>\n80377967955  5529370009675487  61981459067  2  200031370</p>&nbsp;</span><span style=\"font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Web&quot;, sans-serif; font-size: 14px; white-space: pre-wrap;\"><p>66519721034  6550070002755738  61992293313  2  200022626<br>\n66519721034  4219570002531227  61999755798  2  200017662<br>\n66519721034  4593602133983799  61981364647  2  200000662<br>\n66519721034  5126820008511809  0  2  200001276<br>\n66519721034  5530960004027531  61999755798  2  200033160<br>\n66519721034  5090450001151353  61984212868  2  200030418<br>\n66519721034  5405930003152111  61992000627  2  200031373<br>\n66519721034  6516770008126221  61992000627  2  200031372<br>\n66519721034  6516590005072818  61981277724  2  200034212<br>\n66519721034  4593830008213717  61984212868  2  200030433<br>\n66519721034  5529370008637736  61984212868  2  200033029<br>\n66519721034  5529370003711338  61999755798  2  200033160</p>&nbsp;</span></span>",
+          "className": "sub-campo"
+        }
+      ]
+    }
+  }
+}
